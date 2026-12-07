@@ -1,0 +1,492 @@
+import { IconDefinition } from '../types/icon';
+
+export const CYBER_ICONS_PART_2: IconDefinition[] = [
+  {
+    id: 'secure-transfer',
+    index: 21,
+    name: 'Secure Transfer',
+    category: 'Network Defense',
+    keywords: ['sftp', 'file transfer', 'encrypted', 'exchange', 'arrows'],
+    fixSummary: 'Aligned both locked document cards and opposing directional transfer arrows.',
+    primitives: [
+      // Top-left doc + lock
+      { tag: 'path', attrs: { d: 'M10 10 H24 L29 15 V35 H10 Z' }, role: 'surface' },
+      { tag: 'polygon', attrs: { points: '24,10 24,15 29,15' }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M16.5 24 V21.5 A3 3 0 0 1 22.5 21.5 V24' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 15, y: 24, width: 9, height: 7.5, rx: 1.5 }, role: 'accent' },
+      // Top-right arrow
+      { tag: 'line', attrs: { x1: 35, y1: 19, x2: 50, y2: 19 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '45.5,14.5 50.5,19 45.5,23.5' }, role: 'stroke' },
+      // Bottom-left arrow
+      { tag: 'line', attrs: { x1: 14, y1: 45, x2: 29, y2: 45 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '18.5,40.5 13.5,45 18.5,49.5' }, role: 'stroke' },
+      // Bottom-right doc + lock
+      { tag: 'path', attrs: { d: 'M35 29 H49 L54 34 V54 H35 Z' }, role: 'surface' },
+      { tag: 'polygon', attrs: { points: '49,29 49,34 54,34' }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M41.5 43 V40.5 A3 3 0 0 1 47.5 40.5 V43' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 40, y: 43, width: 9, height: 7.5, rx: 1.5 }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'secure-message',
+    index: 22,
+    name: 'Secure Message',
+    category: 'Network Defense',
+    keywords: ['e2ee', 'chat', 'encrypted', 'messaging', 'bubble'],
+    fixSummary: 'Balanced overlapping duotone speech bubbles with a centered padlock and clean ellipsis dots.',
+    primitives: [
+      {
+        tag: 'path',
+        attrs: { d: 'M29 27 H51 A3 3 0 0 1 54 30 V43 A3 3 0 0 1 51 46 H47 V52 L40 46 H29 A3 3 0 0 1 26 43 V30 A3 3 0 0 1 29 27 Z' },
+        role: 'accent',
+      },
+      { tag: 'circle', attrs: { cx: 36, cy: 38, r: 1.3 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 41, cy: 38, r: 1.3 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 46, cy: 38, r: 1.3 }, role: 'solid' },
+      // Left bubble with lock
+      {
+        tag: 'path',
+        attrs: { d: 'M13 13 H35 A3 3 0 0 1 38 16 V30 A3 3 0 0 1 35 33 H22 L15 39 V33 H13 A3 3 0 0 1 10 30 V16 A3 3 0 0 1 13 13 Z' },
+        role: 'surface',
+      },
+      { tag: 'path', attrs: { d: 'M20.5 22 V19.5 A3.5 3.5 0 0 1 27.5 19.5 V22' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 18.5, y: 22, width: 11, height: 8, rx: 1.5 }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'certificate',
+    index: 23,
+    name: 'Certificate',
+    category: 'Governance & Audit',
+    keywords: ['ssl', 'tls', 'x509', 'scroll', 'seal'],
+    fixSummary: 'Aligned the vertical scroll certificate curls and sharpened the overlapping security seal.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M15 11 H47 V45 H15 Z' }, role: 'surface' },
+      { tag: 'rect', attrs: { x: 12, y: 10, width: 35, height: 6, rx: 3 }, role: 'accent' },
+      { tag: 'rect', attrs: { x: 15, y: 44, width: 32, height: 6, rx: 3 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 21, y1: 22, x2: 41, y2: 22 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 21, y1: 28, x2: 41, y2: 28 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 21, y1: 34, x2: 34, y2: 34 }, role: 'stroke' },
+      // Seal bottom-right
+      { tag: 'polygon', attrs: { points: '42,44 40,55 45,52 48,55 48,44' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 45, cy: 40, r: 8.5 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 45, cy: 40, r: 5.5 }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'security-key',
+    index: 24,
+    name: 'Security Key',
+    category: 'Identity & Access',
+    keywords: ['yubikey', 'fido2', 'usb', 'hardware', 'token'],
+    fixSummary: 'Constructed exact 45-degree diagonal symmetry for the USB key body, chip, and six circuit pins.',
+    primitives: [
+      // Diagonal USB connector
+      { tag: 'rect', attrs: { x: 12, y: 40, width: 10, height: 10, rx: 1, transform: 'rotate(-45 17 45)' }, role: 'surface' },
+      // Key body
+      { tag: 'rect', attrs: { x: 19, y: 20, width: 32, height: 16, rx: 7, transform: 'rotate(-45 35 28)' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 46, cy: 17, r: 2 }, role: 'surface' },
+      // Inner microchip
+      { tag: 'rect', attrs: { x: 29, y: 24, width: 9, height: 9, rx: 1.5, transform: 'rotate(-45 33.5 28.5)' }, role: 'surface' },
+      // Circuit traces
+      { tag: 'line', attrs: { x1: 27, y1: 23, x2: 21, y2: 17 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 19.5, cy: 15.5, r: 1.6 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 40, y1: 36, x2: 46, y2: 42 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 47.5, cy: 43.5, r: 1.6 }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'backup-security',
+    index: 25,
+    name: 'Backup Security',
+    category: 'Device & Endpoint',
+    keywords: ['cloud', 'restore', 'server', 'lock', 'recovery'],
+    fixSummary: 'Clarified the cloud sync cycle arrows above the linked server rack and security padlock.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M20 31 H46 A7 7 0 0 0 47.5 17.5 A10.5 10.5 0 0 0 27 14 A8 8 0 0 0 20 31 Z' }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M27 21 A6.5 6.5 0 0 1 39 20' }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M39 25 A6.5 6.5 0 0 1 27 26' }, role: 'stroke' },
+      // Server stack bottom-left
+      { tag: 'rect', attrs: { x: 10, y: 31, width: 17, height: 22, rx: 2 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 10, y1: 38.5, x2: 27, y2: 38.5 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 46, x2: 27, y2: 46 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 14, cy: 35, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 14, cy: 42, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 14, cy: 49.5, r: 1 }, role: 'solid' },
+      // Connector & lock bottom-right
+      { tag: 'polyline', attrs: { points: '27,48 34,48 34,42 38,42' }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M42 40 V36.5 A4 4 0 0 1 50 36.5 V40' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 39, y: 40, width: 14, height: 12, rx: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 46, cy: 45.5, r: 1.3 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'device-security',
+    index: 26,
+    name: 'Device Security',
+    category: 'Device & Endpoint',
+    keywords: ['mdm', 'multi-device', 'tablet', 'desktop', 'mobile'],
+    fixSummary: 'Balanced desktop, phone, and tablet screens symmetrically around the central shield.',
+    primitives: [
+      { tag: 'rect', attrs: { x: 14, y: 15, width: 36, height: 26, rx: 2.5 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 32, y1: 41, x2: 32, y2: 48 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 24, y1: 48, x2: 40, y2: 48 }, role: 'stroke' },
+      // Center shield
+      { tag: 'path', attrs: { d: 'M32 10 L42 14 V22.5 C42 29 37 33 32 35 C27 33 22 29 22 22.5 V14 Z' }, role: 'accent' },
+      // Left smartphone
+      { tag: 'rect', attrs: { x: 9, y: 29, width: 12, height: 22, rx: 2 }, role: 'surface' },
+      { tag: 'rect', attrs: { x: 11.5, y: 32.5, width: 7, height: 13.5, rx: 1 }, role: 'accent' },
+      // Right tablet
+      { tag: 'rect', attrs: { x: 40, y: 27, width: 15, height: 24, rx: 2 }, role: 'surface' },
+      { tag: 'rect', attrs: { x: 42.5, y: 30.5, width: 10, height: 16, rx: 1 }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'network-monitor',
+    index: 27,
+    name: 'Network Monitor',
+    category: 'Network Defense',
+    keywords: ['topology', 'radar', 'nodes', 'traffic', 'telemetry'],
+    fixSummary: 'Aligned radial network nodes around the concentric radar hub and side telemetry screen.',
+    primitives: [
+      { tag: 'line', attrs: { x1: 30, y1: 11, x2: 30, y2: 53 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 32, x2: 45, y2: 32 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 15, y1: 17, x2: 45, y2: 47 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 45, y1: 17, x2: 15, y2: 47 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 30, cy: 32, r: 10.5 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 30, cy: 32, r: 5 }, role: 'accent' },
+      // Outer nodes
+      { tag: 'circle', attrs: { cx: 30, cy: 11, r: 2.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 30, cy: 53, r: 2.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 10, cy: 32, r: 2.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 15, cy: 17, r: 2.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 45, cy: 17, r: 2.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 15, cy: 47, r: 2.8 }, role: 'accent' },
+      // Monitor panel right
+      { tag: 'rect', attrs: { x: 42, y: 26, width: 14, height: 17, rx: 2 }, role: 'surface' },
+      { tag: 'rect', attrs: { x: 45, y: 29, width: 8, height: 5, rx: 0.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 46, cy: 38, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 49, cy: 38, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 52, cy: 38, r: 1 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'access-log',
+    index: 28,
+    name: 'Access Log',
+    category: 'Governance & Audit',
+    keywords: ['audit log', 'notebook', 'timestamp', 'history', 'journal'],
+    fixSummary: 'Aligned the five spiral rings, centered the clock dial, and refined the bottom-right padlock.',
+    primitives: [
+      { tag: 'rect', attrs: { x: 14, y: 11, width: 32, height: 42, rx: 3 }, role: 'accent' },
+      // Spiral rings
+      { tag: 'line', attrs: { x1: 10, y1: 18, x2: 17, y2: 18 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 25, x2: 17, y2: 25 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 32, x2: 17, y2: 32 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 39, x2: 17, y2: 39 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 46, x2: 17, y2: 46 }, role: 'stroke' },
+      // Clock on cover
+      { tag: 'circle', attrs: { cx: 31, cy: 27, r: 9.5 }, role: 'surface' },
+      { tag: 'polyline', attrs: { points: '31,21.5 31,27 35,29' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 22, y1: 42, x2: 35, y2: 42 }, role: 'stroke' },
+      // Lock bottom-right
+      { tag: 'path', attrs: { d: 'M42 40 V36.5 A4 4 0 0 1 50 36.5 V40' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 39, y: 40, width: 14, height: 12, rx: 2 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 46, cy: 45.5, r: 1.3 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'risk-assessment',
+    index: 29,
+    name: 'Risk Assessment',
+    category: 'Governance & Audit',
+    keywords: ['gauge', 'score', 'alert', 'vulnerability', 'meter'],
+    fixSummary: 'Balanced the risk speedometer dial segments with a sharp warning triangle badge.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M10 47 A22 22 0 0 1 54 47' }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M16 47 A16 16 0 0 1 48 47' }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 10, y1: 47, x2: 54, y2: 47 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 32, y1: 25, x2: 32, y2: 31 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 18, y1: 33, x2: 22, y2: 37 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 46, y1: 33, x2: 42, y2: 37 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 32, y1: 47, x2: 41, y2: 34 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 32, cy: 47, r: 2.5 }, role: 'solid' },
+      // Alert triangle top-right
+      { tag: 'polygon', attrs: { points: '48,14 56,27 40,27' }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 48, y1: 19, x2: 48, y2: 22 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 48, cy: 24.5, r: 0.9 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'phishing-protection',
+    index: 30,
+    name: 'Phishing Protection',
+    category: 'Threat Detection',
+    keywords: ['email', 'hook', 'spam', 'shield', 'anti-phishing'],
+    fixSummary: 'Aligned the fishing hook curve dropping into the open envelope protected by a foreground shield.',
+    primitives: [
+      // Open envelope
+      { tag: 'polygon', attrs: { points: '12,26 30,15 48,26 48,47 12,47' }, role: 'surface' },
+      { tag: 'polyline', attrs: { points: '12,26 30,38 48,26' }, role: 'stroke' },
+      // Fishing line & hook
+      { tag: 'line', attrs: { x1: 30, y1: 9, x2: 30, y2: 24 }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M30 24 A4.5 4.5 0 0 1 22 25 L24 22' }, role: 'stroke' },
+      // Shield bottom-right
+      { tag: 'path', attrs: { d: 'M43 29 L55 33.5 V42 C55 49 49 53 43 55 C37 53 31 49 31 42 V33.5 Z' }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M43 32.5 L51 35.5 V41.5 C51 46.8 46.8 49.5 43 51 C39.2 49.5 35 46.8 35 41.5 V35.5 Z' }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'data-recovery',
+    index: 31,
+    name: 'Data Recovery',
+    category: 'Device & Endpoint',
+    keywords: ['hdd', 'restore', 'backup', 'disk', 'recycle'],
+    fixSummary: 'Centered the hard drive platter casing inside symmetrical clockwise recovery cycle arrows.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M13 24 A21 21 0 0 1 48 18' }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '44,14 49,18.5 43.5,21' }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M51 40 A21 21 0 0 1 16 46' }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '20,50 15,45.5 20.5,43' }, role: 'stroke' },
+      // Hard drive
+      { tag: 'rect', attrs: { x: 22, y: 19, width: 20, height: 26, rx: 2.5 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 32, cy: 29, r: 6.5 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 32, cy: 29, r: 2 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 26, y1: 40, x2: 35, y2: 40 }, role: 'stroke' },
+    ],
+  },
+  {
+    id: 'secure-login',
+    index: 32,
+    name: 'Secure Login',
+    category: 'Identity & Access',
+    keywords: ['signin', 'auth', 'key', 'password', 'portal'],
+    fixSummary: 'Replaced font-dependent Login text with a crisp title-bar indicator and aligned password dots.',
+    primitives: [
+      // Vertical key left
+      { tag: 'circle', attrs: { cx: 16, cy: 21, r: 6 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 16, cy: 21, r: 2 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 16, y1: 27, x2: 16, y2: 50 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 16, y1: 42, x2: 21, y2: 42 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 16, y1: 48, x2: 21, y2: 48 }, role: 'stroke' },
+      // Login dialog right
+      { tag: 'rect', attrs: { x: 25, y: 15, width: 30, height: 34, rx: 3.5 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 25, y1: 22, x2: 55, y2: 22 }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 29.5, cy: 18.5, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 33, cy: 18.5, r: 1 }, role: 'solid' },
+      { tag: 'rect', attrs: { x: 29, y: 27, width: 22, height: 7, rx: 1.5 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 32, y1: 30.5, x2: 43, y2: 30.5 }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 29, y: 38, width: 22, height: 7, rx: 1.5 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 33, cy: 41.5, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 37, cy: 41.5, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 41, cy: 41.5, r: 1 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 45, cy: 41.5, r: 1 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'privacy-shield',
+    index: 33,
+    name: 'Privacy Shield',
+    category: 'Governance & Audit',
+    keywords: ['eye', 'visibility', 'surveillance', 'shield', 'verified'],
+    fixSummary: 'Centered the wide-eye contour inside the shield alongside a crisp verification checkmark.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M32 10 L51 17 V32 C51 44 42 52 32 55 C22 52 13 44 13 32 V17 Z' }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M32 14 L47 19.5 V31.5 C47 41 39.5 47.5 32 50 C24.5 47.5 17 41 17 31.5 V19.5 Z' }, role: 'accent' },
+      // Eye
+      { tag: 'path', attrs: { d: 'M20 31 C24 24 40 24 44 31 C40 38 24 38 20 31 Z' }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 32, cy: 31, r: 4.5 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 32, cy: 31, r: 2 }, role: 'solid' },
+      // Verified circle
+      { tag: 'circle', attrs: { cx: 47, cy: 47, r: 7.5 }, role: 'accent' },
+      { tag: 'polyline', attrs: { points: '43.5,47 46,49.5 50.8,44.5' }, role: 'stroke' },
+    ],
+  },
+  {
+    id: 'security-dashboard',
+    index: 34,
+    name: 'Security Dashboard',
+    category: 'Monitoring & Alerts',
+    keywords: ['soc', 'overview', 'charts', 'shield', 'metrics'],
+    fixSummary: 'Removed the overlapping sheet number "34" and clarified the embedded pie, trend, bar, and shield widgets.',
+    primitives: [
+      { tag: 'rect', attrs: { x: 9, y: 12, width: 46, height: 40, rx: 3.5 }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M9 15.5 A3.5 3.5 0 0 1 12.5 12 H51.5 A3.5 3.5 0 0 1 55 15.5 V19 H9 Z' }, role: 'accent' },
+      // Pie top-left
+      { tag: 'circle', attrs: { cx: 18, cy: 28, r: 5 }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M18 28 L18 23 A5 5 0 0 1 23 28 Z' }, role: 'surface' },
+      // Trend top-center
+      { tag: 'polyline', attrs: { points: '27,31 31,26 35,28 39,23' }, role: 'stroke' },
+      // Lines top-right
+      { tag: 'line', attrs: { x1: 43, y1: 24, x2: 50, y2: 24 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 43, y1: 29, x2: 50, y2: 29 }, role: 'stroke' },
+      // Mini bars bottom-left
+      { tag: 'rect', attrs: { x: 14, y: 42, width: 3.5, height: 5 }, role: 'accent' },
+      { tag: 'rect', attrs: { x: 19.5, y: 39, width: 3.5, height: 8 }, role: 'accent' },
+      { tag: 'rect', attrs: { x: 25, y: 37, width: 3.5, height: 10 }, role: 'accent' },
+      { tag: 'rect', attrs: { x: 30.5, y: 40, width: 3.5, height: 7 }, role: 'accent' },
+      // Shield bottom-right
+      { tag: 'path', attrs: { d: 'M45 36 L51 38.5 V43 C51 47 48 49.5 45 51 C42 49.5 39 47 39 43 V38.5 Z' }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'token-auth',
+    index: 35,
+    name: 'Token Auth',
+    category: 'Identity & Access',
+    keywords: ['otp', 'hardware token', 'usb', 'passcode', 'dongle'],
+    fixSummary: 'Replaced the blurry 20070 readout with clean scalable token dot segments inside the hardware dongle.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M16 20 H44 V44 H16 A12 12 0 0 1 16 20 Z' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 12, cy: 32, r: 2.5 }, role: 'surface' },
+      { tag: 'rect', attrs: { x: 19, y: 26, width: 21, height: 12, rx: 2 }, role: 'surface' },
+      // Token readout bars/dots
+      { tag: 'circle', attrs: { cx: 23, cy: 32, r: 1.3 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 27.5, cy: 32, r: 1.3 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 32, cy: 32, r: 1.3 }, role: 'solid' },
+      { tag: 'circle', attrs: { cx: 36.5, cy: 32, r: 1.3 }, role: 'solid' },
+      // USB plug right
+      { tag: 'rect', attrs: { x: 44, y: 25, width: 11, height: 14, rx: 1.5 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 48, y1: 29, x2: 52, y2: 29 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 48, y1: 35, x2: 52, y2: 35 }, role: 'stroke' },
+    ],
+  },
+  {
+    id: 'session-control',
+    index: 36,
+    name: 'Session Control',
+    category: 'Identity & Access',
+    keywords: ['timeout', 'logout', 'clock', 'door', 'lock'],
+    fixSummary: 'Aligned the timeout clock dial, exit door frame, and foreground session lock.',
+    primitives: [
+      { tag: 'circle', attrs: { cx: 28, cy: 28, r: 17 }, role: 'surface' },
+      { tag: 'polyline', attrs: { points: '28,17 28,28 35,31' }, role: 'stroke' },
+      // Open door right
+      { tag: 'rect', attrs: { x: 35, y: 31, width: 16, height: 22, rx: 1.5 }, role: 'surface' },
+      { tag: 'polygon', attrs: { points: '35,31 46,27 46,56 35,53' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 43, cy: 42, r: 1.2 }, role: 'solid' },
+      // Lock bottom-left
+      { tag: 'path', attrs: { d: 'M17 39 V35.5 A4.5 4.5 0 0 1 26 35.5 V39' }, role: 'stroke' },
+      { tag: 'rect', attrs: { x: 14, y: 39, width: 15, height: 13, rx: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 21.5, cy: 44.5, r: 1.4 }, role: 'solid' },
+    ],
+  },
+  {
+    id: 'identity-management',
+    index: 37,
+    name: 'Identity Management',
+    category: 'Identity & Access',
+    keywords: ['iam', 'directory', 'rbac', 'users', 'key'],
+    fixSummary: 'Balanced the hierarchical org tree connecting three user nodes, central ID card, and key.',
+    primitives: [
+      { tag: 'line', attrs: { x1: 32, y1: 19, x2: 32, y2: 24 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '16,42 16,32 48,32 48,42' }, role: 'stroke' },
+      // Top user
+      { tag: 'circle', attrs: { cx: 32, cy: 13, r: 3.5 }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M26 21 A6 6 0 0 1 38 21 Z' }, role: 'accent' },
+      // Center ID badge
+      { tag: 'rect', attrs: { x: 22, y: 24, width: 20, height: 14, rx: 2 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 27, cy: 29, r: 2 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 32, y1: 29, x2: 39, y2: 29 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 32, y1: 33, x2: 38, y2: 33 }, role: 'stroke' },
+      // Bottom key
+      { tag: 'circle', attrs: { cx: 27, cy: 47, r: 3.5 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 30.5, y1: 47, x2: 40, y2: 47 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 36, y1: 47, x2: 36, y2: 50 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 39, y1: 47, x2: 39, y2: 50 }, role: 'stroke' },
+      // Bottom-left & right users
+      { tag: 'circle', attrs: { cx: 14, cy: 44, r: 3 }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M9 53 A5 5 0 0 1 19 53 Z' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 50, cy: 44, r: 3 }, role: 'accent' },
+      { tag: 'path', attrs: { d: 'M45 53 A5 5 0 0 1 55 53 Z' }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'compliance',
+    index: 38,
+    name: 'Compliance',
+    category: 'Governance & Audit',
+    keywords: ['soc2', 'iso27001', 'policy', 'checklist', 'certified'],
+    fixSummary: 'Aligned the four compliance checkmarks on the policy sheet beside the certification seal.',
+    primitives: [
+      { tag: 'path', attrs: { d: 'M13 10 H39 L47 18 V52 H13 Z' }, role: 'surface' },
+      { tag: 'polygon', attrs: { points: '39,10 39,18 47,18' }, role: 'accent' },
+      { tag: 'polyline', attrs: { points: '18,21 20,23 23.5,19' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 27, y1: 21, x2: 38, y2: 21 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '18,29 20,31 23.5,27' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 27, y1: 29, x2: 41, y2: 29 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '18,37 20,39 23.5,35' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 27, y1: 37, x2: 35, y2: 37 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '18,45 20,47 23.5,43' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 27, y1: 45, x2: 34, y2: 45 }, role: 'stroke' },
+      // Seal bottom-right
+      { tag: 'polygon', attrs: { points: '42,44 40,55 45,52 48,55 48,44' }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 45, cy: 39, r: 9 }, role: 'surface' },
+      { tag: 'circle', attrs: { cx: 45, cy: 39, r: 6 }, role: 'accent' },
+      { tag: 'polyline', attrs: { points: '42,39 44,41 48.2,36.8' }, role: 'stroke' },
+    ],
+  },
+  {
+    id: 'threat-intelligence',
+    index: 39,
+    name: 'Threat Intelligence',
+    category: 'Threat Detection',
+    keywords: ['cti', 'ai', 'brain', 'shield', 'network'],
+    fixSummary: 'Balanced the cortical brain circuit nodes with the overlapping browser shield card.',
+    primitives: [
+      // Circuit lines
+      { tag: 'line', attrs: { x1: 11, y1: 24, x2: 20, y2: 28 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 9, y1: 35, x2: 19, y2: 35 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 11, y1: 46, x2: 20, y2: 41 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 28, y1: 45, x2: 28, y2: 53 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 37, y1: 42, x2: 46, y2: 47 }, role: 'stroke' },
+      // Nodes
+      { tag: 'circle', attrs: { cx: 10, cy: 23, r: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 8.5, cy: 35, r: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 10, cy: 47, r: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 28, cy: 54, r: 2 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 47, cy: 48, r: 2 }, role: 'accent' },
+      // Brain core
+      { tag: 'circle', attrs: { cx: 28, cy: 34, r: 10.5 }, role: 'accent' },
+      { tag: 'line', attrs: { x1: 28, y1: 24, x2: 28, y2: 44 }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M23 30 Q25.5 33 23 36' }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M33 30 Q30.5 33 33 36' }, role: 'stroke' },
+      // Overlapping shield window top-right
+      { tag: 'rect', attrs: { x: 33, y: 11, width: 22, height: 19, rx: 2.5 }, role: 'surface' },
+      { tag: 'line', attrs: { x1: 33, y1: 16, x2: 55, y2: 16 }, role: 'stroke' },
+      { tag: 'path', attrs: { d: 'M44 19 L49.5 21 V25 C49.5 28 47 30 44 31 C41 30 38.5 28 38.5 25 V21 Z' }, role: 'accent' },
+    ],
+  },
+  {
+    id: 'cyber-defense',
+    index: 40,
+    name: 'Cyber Defense',
+    category: 'Network Defense',
+    keywords: ['swords', 'shield', 'secops', 'circuit', 'protection'],
+    fixSummary: 'Aligned 45-degree crossed blades, centered shield, and six symmetric circuit branches.',
+    primitives: [
+      // Left circuit pins
+      { tag: 'polyline', attrs: { points: '20,25 14,25 11,20' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 10, y1: 32, x2: 19, y2: 32 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '20,39 14,39 11,44' }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 10, cy: 19, r: 1.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 9, cy: 32, r: 1.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 10, cy: 45, r: 1.8 }, role: 'accent' },
+      // Right circuit pins
+      { tag: 'polyline', attrs: { points: '44,25 50,25 53,20' }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 45, y1: 32, x2: 54, y2: 32 }, role: 'stroke' },
+      { tag: 'polyline', attrs: { points: '44,39 50,39 53,44' }, role: 'stroke' },
+      { tag: 'circle', attrs: { cx: 54, cy: 19, r: 1.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 55, cy: 32, r: 1.8 }, role: 'accent' },
+      { tag: 'circle', attrs: { cx: 54, cy: 45, r: 1.8 }, role: 'accent' },
+      // Crossed swords
+      { tag: 'line', attrs: { x1: 16, y1: 48, x2: 48, y2: 14 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 15, y1: 42, x2: 22, y2: 49 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 48, y1: 48, x2: 16, y2: 14 }, role: 'stroke' },
+      { tag: 'line', attrs: { x1: 49, y1: 42, x2: 42, y2: 49 }, role: 'stroke' },
+      // Center shield
+      { tag: 'path', attrs: { d: 'M32 14 L46 19.5 V31.5 C46 41.5 39 48 32 51 C25 48 18 41.5 18 31.5 V19.5 Z' }, role: 'surface' },
+      { tag: 'path', attrs: { d: 'M32 17.5 L42.5 21.5 V31.5 C42.5 39 37 44 32 46.5 C27 44 21.5 39 21.5 31.5 V21.5 Z' }, role: 'accent' },
+    ],
+  },
+];
